@@ -1,0 +1,3 @@
+cities_file: cities_inspections.xlsx
+technicians_file: technicians_locations.xlsx
+number_of_days: 5
